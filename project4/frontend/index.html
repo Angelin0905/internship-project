@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Project4 API Integration</title>
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header>
+      <h1>Link Saver</h1>
+      <p>Save and browse links using backend APIs and live frontend updates.</p>
+    </header>
+
+    <section class="controls">
+      <form id="linkForm">
+        <div class="form-field">
+          <label for="linkTitle">Link title</label>
+          <input id="linkTitle" type="text" placeholder="Enter the link title" />
+        </div>
+        <div class="form-field">
+          <label for="linkUrl">Link URL</label>
+          <input id="linkUrl" type="url" placeholder="https://example.com" />
+        </div>
+        <button type="submit">Save Link</button>
+      </form>
+      <div id="statusMessage" class="status-message"></div>
+    </section>
+
+    <section class="task-list-card">
+      <div class="task-list-header">
+        <h2>Saved Links</h2>
+        <button id="refreshButton" type="button">Refresh</button>
+      </div>
+      <div id="linkList" class="task-list"></div>
+    </section>
+  </div>
+
+  <script src="index.js"></script>
+</body>
+</html>
